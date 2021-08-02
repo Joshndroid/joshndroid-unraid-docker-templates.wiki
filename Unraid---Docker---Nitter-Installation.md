@@ -1,5 +1,3 @@
-# **Nitter – Unraid Docker Installation**
-
 This Unraid Docker Installation guide will mostly assume a few things;
 1.	You have docker enabled within Unraid
 2.	You have enabled community apps within Unraid
