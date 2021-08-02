@@ -16,12 +16,12 @@ With that in mind, the installation of Baikal is rather simple once you have the
 12.	Set your network type as needed (OPTIONAL - Set network type as your network that you utilize for your SSL certs (for me its proxnetwork).)
 13.	Add in your static IP address that you will utilize for Baikal. (It makes it easier to get to your hosted instance)
 14.	Add in a ‘path’ as;
-•	Name – Config
-•	Container Path - /var/www/baikal/config
-•	Host Path - /mnt/user/appdata/baikal/config (this could be changed to whatever suits your local server path requirements if your appdata path is different)
-•	Default Value - /mnt/user/appdata/baikal/config (see above)
-•	Acccess Mode – Read/Write
-•	Description – Container Path: /var/www/baikal/config
+* •	Name – Config
+* •	Container Path - /var/www/baikal/config
+* •	Host Path - /mnt/user/appdata/baikal/config (this could be changed to whatever suits your local server path requirements if your appdata path is different)
+* •	Default Value - /mnt/user/appdata/baikal/config (see above)
+* •	Acccess Mode – Read/Write
+* •	Description – Container Path: /var/www/baikal/config
 15.	Add in a ‘path’ as;
 •	Name – Specific
 •	Container Path - /var/www/baikal/Specific
