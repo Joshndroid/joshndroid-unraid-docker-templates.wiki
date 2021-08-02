@@ -1,32 +1,3 @@
-## Is your feature request related to a problem? Please describe.
-
-You don't have an Unraid installation guide
-
-## Describe the solution you'd like
-A wiki that is able to be edited by further contributors and then a link into the installation section for unraid users.
-
-## Describe alternatives you've considered
-N/A
-
-## Additional context
-
-Hello.
-I came across your program while initially searching for a privacy focused reddit front end after checking out nitter/invidious/etc
-
-I utilise Unraid as my main server PC as many others do out there.
-If you have not heard of Unraid before - https://unraid.net/
-Unraid community apps - https://unraid.net/community/apps
-
-I have setup your libreddit docker to run within unraid. At present I have written a bit of a guide for others out there who wish to give this a whirl. I will post it here as you dont have a wiki setup where I can post it in there. I was potentially going to submit a community apps version compatible to make the process a bit easier for others but may leave mine to run for a while longer before I jump to that.
-
-If possible, could you start a wiki that I could post the guide to and potentially allow it to be linked to to the installation section of your readme?
-
-Here is what I have working within my setup thus far;
-
------------------------------------------------------------------------------------------
-
-Libreddit – Unraid Docker Installation
-
 This Unraid Docker Installation guide will mostly assume a few things;
 1.	You have docker enabled within Unraid
 2.	You have enabled community apps within Unraid
