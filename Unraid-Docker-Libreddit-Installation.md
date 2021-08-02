@@ -6,7 +6,7 @@ This Unraid Docker Installation guide will mostly assume a few things;
 
 3.	You have enabled within settings the ability to utilize dockerhub for search results (_see settings within apps tab_)
 
-4.	OPTIONAL - You have a reverse proxy container and network to allow for certificate handling & SSL connections
+4.	_OPTIONAL - You have a reverse proxy container and network to allow for certificate handling & SSL connections_
 
 With that in mind, the installation of Libreddit is rather simple once you have the above setup.
 
