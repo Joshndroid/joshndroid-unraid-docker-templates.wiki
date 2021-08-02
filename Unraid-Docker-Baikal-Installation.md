@@ -10,7 +10,7 @@ With that in mind, the installation of Baikal is rather simple once you have the
 6.	Click to begin the installation of Baikal within the search result. (_The repo is ckulka/baikal_)
 7.	Set the toggle on the right in the template as ‘advanced view’ (_It defaults to basic view_)
 8.	Check that your satified with the tag that is being placed within your docker repo line to ensure your pulling the right version that you want. See here for further tags and their update history https://hub.docker.com/r/ckulka/baikal/tags?page=1&ordering=last_updated
-9.	Set your ‘Icon URL’ as https://github.com/sabre-io/sabre.io/blob/master/source/img/baikal.png?raw=true (_This will provide you with the Baikal logo_)
+9.	Set your ‘Icon URL’ as https://raw.githubusercontent.com/sabre-io/sabre.io/master/source/img/baikal.png (_This will provide you with the Baikal logo_)
 10.	Set your ‘WebUI’ as http://[IP]:[PORT:80]/ (_This could be changed to whatever suits your local server port requirements - see below_)
 11.	Set ‘Extra Parameters’ as --restart=always
 12.	Set your network type as needed (_OPTIONAL - Set network type as your network that you utilize for your SSL certs (for me its proxnetwork)._)
