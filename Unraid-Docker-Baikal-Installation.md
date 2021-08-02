@@ -16,26 +16,26 @@ With that in mind, the installation of Baikal is rather simple once you have the
 12.	Set your network type as needed (OPTIONAL - Set network type as your network that you utilize for your SSL certs (for me its proxnetwork).)
 13.	Add in your static IP address that you will utilize for Baikal. (It makes it easier to get to your hosted instance)
 14.	Add in a ‘path’ as;
-* •	Name – Config
-* •	Container Path - /var/www/baikal/config
-* •	Host Path - /mnt/user/appdata/baikal/config (this could be changed to whatever suits your local server path requirements if your appdata path is different)
-* •	Default Value - /mnt/user/appdata/baikal/config (see above)
-* •	Acccess Mode – Read/Write
-* •	Description – Container Path: /var/www/baikal/config
+*	Name – Config
+*	Container Path - /var/www/baikal/config
+*	Host Path - /mnt/user/appdata/baikal/config (this could be changed to whatever suits your local server path requirements if your appdata path is different)
+*	Default Value - /mnt/user/appdata/baikal/config (see above)
+*	Acccess Mode – Read/Write
+*	Description – Container Path: /var/www/baikal/config
 15.	Add in a ‘path’ as;
-•	Name – Specific
-•	Container Path - /var/www/baikal/Specific
-•	Host Path - /mnt/user/appdata/baikal/specific (this could be changed to whatever suits your local server path requirements if your appdata path is different)
-•	Default Value - /mnt/user/appdata/baikal/specific (see above)
-•	Acccess Mode – Read/Write
-•	Description – Container Path: /var/www/baikal/Specific
+*	Name – Specific
+*	Container Path - /var/www/baikal/Specific
+*	Host Path - /mnt/user/appdata/baikal/specific (this could be changed to whatever suits your local server path requirements if your appdata path is different)
+*	Default Value - /mnt/user/appdata/baikal/specific (see above)
+*	Acccess Mode – Read/Write
+*	Description – Container Path: /var/www/baikal/Specific
 16.	Now add in a ‘port’ as;
-•	Name – Port
-•	Container Port – 80
-•	Host Port – 80 (this could be changed to whatever suits your local server port requirements if your 80 is already in use)
-•	Default Value – 80 (this could be changed to whatever suits your local server port requirements - as above)
-•	Connection Type – TCP
-•	Description – Container Port: 80
+*	Name – Port
+*	Container Port – 80
+*	Host Port – 80 (this could be changed to whatever suits your local server port requirements if your 80 is already in use)
+*	Default Value – 80 (this could be changed to whatever suits your local server port requirements - as above)
+*	Connection Type – TCP
+*	Description – Container Port: 80
 17.	Click apply to download/install the container.
 20.	Start your Baikal docker container
 21.	OPTIONAL – Head over to your SSL cert provider container of choice and set-up as necessary to server certs to your Baikal instance for your domain.
