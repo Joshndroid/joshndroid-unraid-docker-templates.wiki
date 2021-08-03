@@ -1,3 +1,9 @@
+# Unraid Docker Baikal Installation
+
+**I have added the Baikal docker container template within Unraid. See the community apps section within your Unraid Server for easier installation. The template version tracks the docker container developed and maintained by @chulka and is merely a template to get you going**
+
+If you would like to roll your own installation straight from docker hub please continue
+
 This Unraid Docker Installation guide will mostly assume a few things;
 1.	You have docker enabled within Unraid
 
