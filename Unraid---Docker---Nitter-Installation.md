@@ -1,6 +1,5 @@
 _Please note - For Unraid, I have released a 'Community Apps' template which has simplified the installation of Nitter on your device allowing you to jump to step 15 once you have found Nitter in the Community Apps page. However, if you wish to install directly from DockerHub yourself you can continue to follow these steps._
 
-
 This Unraid Docker Installation guide will mostly assume a few things;
 1.	You have docker enabled within Unraid
 2.	You have enabled community apps within Unraid
@@ -46,31 +45,7 @@ With that in mind, the installation of Nitter is rather simple once you have the
 - Enter terminal from the webGUI of Unraid and navigate over to /mnt/user/appdata/nitter
 - Use your terminal text editor of choice (vi or nano)
   _For example – nano nitter.conf_
-- Paste in the following nitter.conf (_this is the same as the one listed on the installation guide in Nitter's readme_)
-
-```
-[Unit]
-Description=Nitter (An alternative Twitter front-end)
-After=syslog.target
-After=network.target
-
-[Service]
-Type=simple
-
-# set user and group
-User=nitter
-Group=nitter
-
-# configure location
-WorkingDirectory=/home/nitter/nitter
-ExecStart=/home/nitter/nitter/nitter
-
-Restart=always
-RestartSec=15
-
-[Install]
-WantedBy=multi-user.target
-```
+- Paste in the contents of the nitter.conf directly from https://github.com/zedeus/nitter/blob/master/nitter.conf
 
 18. Start your Nitter docker container
 19. _OPTIONAL – Head over to your SSL cert provider container of choice and set-up as necessary to server certs to your Nitter instance for your domain_.
